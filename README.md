@@ -59,3 +59,7 @@ An ultra-lightweight, high-performance deep learning JIT compiler built from scr
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BSODsystem32&theme=tokyonight&animation=draw" height="165" alt="stats" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=BSODsystem32&theme=tokyonight&animation=draw" height="165" alt="languages" />
 </p>
+
+---
+
+![svg](profile-3d-contrib/profile-night-rainbow.svg)
